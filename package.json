@@ -10,7 +10,7 @@
   "license": "MIT",
   "description": "",
   "dependencies": {
-    "mqtt": "^5.10.3",
-    "suncalc": "^1.9.0"
+    "astronomy-engine": "^2.1.19",
+    "mqtt": "^5.10.3"
   }
 }
